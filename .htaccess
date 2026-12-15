@@ -1,5 +1,12 @@
 RewriteEngine On
 
+
+# Juridische pagina's
+RewriteRule ^privacy/?$ privacy.html [L]
+RewriteRule ^imprint/?$ imprint.html [L]
+RewriteRule ^disclaimer/?$ disclaimer.html [L]
+RewriteRule ^cookies/?$ cookies.html [L]
+
 # Dedicated server rules page.
 RewriteRule ^server-regels/?$ /regels [R=301,L]
 RewriteRule ^regels/?$ server-regels.html [L]
