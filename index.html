@@ -84,6 +84,21 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
   }
 }
 
+/* Cookiekeuze */
+.cookie-banner{position:fixed;left:18px;right:18px;bottom:18px;z-index:1000;max-width:760px;margin:0 auto;padding:22px;background:#fff;border:1px solid #d8bd72;border-radius:16px;box-shadow:0 12px 40px #17201930;display:none}
+.cookie-banner.is-visible{display:block}
+.cookie-banner h2{font-size:21px;margin:0 0 8px;color:#172019}
+.cookie-banner p{margin:0 0 14px;color:#607064;font-size:14px;line-height:1.55}
+.cookie-actions{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-actions button,.cookie-settings-button{border:1px solid #b18424;border-radius:9px;padding:11px 15px;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.cookie-accept{background:linear-gradient(135deg,#f0c75e,#c9962f);color:#30230d}
+.cookie-reject,.cookie-settings-button{background:#fff;color:#334139;border-color:#cbd4c8}
+.cookie-settings-button{position:fixed;right:14px;bottom:14px;z-index:999;box-shadow:0 4px 16px #17201920;display:none}
+.cookie-settings-button.is-visible{display:block}
+.cookie-banner a{color:#8c6720;font-weight:700}
+@media(max-width:700px){.cookie-banner{left:10px;right:10px;bottom:10px;padding:17px}.cookie-actions{display:grid;grid-template-columns:1fr}.cookie-actions button{width:100%;min-height:44px}.cookie-settings-button{right:10px;bottom:10px}}
+
+
 </style>
 </head>
 <body>
@@ -189,6 +204,106 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
   addEventListener('load',init,{once:true});
   addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(init,150)},{passive:true});
+})();
+</script>
+
+
+<div id="hvmc-cookie-consent" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="hvmc-cookie-title" aria-describedby="hvmc-cookie-description">
+  <h2 id="hvmc-cookie-title">Cookievoorkeuren</h2>
+  <p id="hvmc-cookie-description">HVMC gebruikt noodzakelijke opslag om je cookievoorkeur te onthouden. Als je analytische cookies toestaat, helpen Google Analytics en Google Tag Manager ons begrijpen hoe de website wordt gebruikt. Je kunt je keuze later altijd aanpassen. <a href="/privacy">Meer informatie</a>.</p>
+  <div class="cookie-actions">
+    <button type="button" class="cookie-reject" id="hvmc-cookie-reject">Alleen noodzakelijk</button>
+    <button type="button" class="cookie-accept" id="hvmc-cookie-accept">Analytische cookies toestaan</button>
+  </div>
+</div>
+<button type="button" class="cookie-settings-button" id="hvmc-cookie-settings" aria-label="Cookievoorkeuren aanpassen">Cookie-instellingen</button>
+<script>
+(() => {
+  const GTM_ID = 'GTM-MBF4QCP7';
+  const CONSENT_COOKIE = 'hvmc_cookie_consent';
+  const MAX_AGE = 60 * 60 * 24 * 180;
+  const banner = document.getElementById('hvmc-cookie-consent');
+  const settingsButton = document.getElementById('hvmc-cookie-settings');
+  const acceptButton = document.getElementById('hvmc-cookie-accept');
+  const rejectButton = document.getElementById('hvmc-cookie-reject');
+  if (!banner || !settingsButton || !acceptButton || !rejectButton) return;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+
+  // Consent Mode v2: analytics en advertentietoestemming staan standaard uit.
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+
+  const readConsent = () => {
+    const item = document.cookie.split('; ').find(row => row.startsWith(CONSENT_COOKIE + '='));
+    return item ? decodeURIComponent(item.split('=').slice(1).join('=')) : null;
+  };
+  const saveConsent = value => {
+    const secure = location.protocol === 'https:' ? '; Secure' : '';
+    document.cookie = CONSENT_COOKIE + '=' + encodeURIComponent(value) +
+      '; Max-Age=' + MAX_AGE + '; Path=/; SameSite=Lax' + secure;
+  };
+  let gtmLoaded = false;
+
+  const loadGTM = () => {
+    if (gtmLoaded) return;
+    gtmLoaded = true;
+    window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM_ID);
+    document.head.appendChild(script);
+  };
+
+  const applyConsent = analyticsAllowed => {
+    window.gtag('consent', 'update', {
+      analytics_storage: analyticsAllowed ? 'granted' : 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    if (analyticsAllowed) loadGTM();
+  };
+
+  const closeBanner = () => {
+    banner.classList.remove('is-visible');
+    settingsButton.classList.add('is-visible');
+  };
+  const openBanner = () => {
+    banner.classList.add('is-visible');
+    settingsButton.classList.remove('is-visible');
+  };
+
+  acceptButton.addEventListener('click', () => {
+    saveConsent('analytics');
+    applyConsent(true);
+    closeBanner();
+  });
+  rejectButton.addEventListener('click', () => {
+    saveConsent('necessary');
+    applyConsent(false);
+    closeBanner();
+  });
+  settingsButton.addEventListener('click', openBanner);
+
+  const savedChoice = readConsent();
+  if (savedChoice === 'analytics') {
+    applyConsent(true);
+    closeBanner();
+  } else if (savedChoice === 'necessary') {
+    applyConsent(false);
+    closeBanner();
+  } else {
+    openBanner();
+  }
 })();
 </script>
 
