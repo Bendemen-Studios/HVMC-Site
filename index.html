@@ -124,7 +124,7 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
 <section class="section"><div class="kicker">Onze missie</div><h2>Een server waar je jezelf kunt zijn.</h2><p>Hero's Vault draait om samen spelen, creativiteit en een fijne community. We willen een plek bieden waar jonge spelers op een positieve manier Minecraft kunnen beleven.</p></section>
 <section class="section" id="gamemodes"><div class="kicker">Jouw avontuur</div><h2>Gamemodes</h2><div class="cards"><article class="card"><div class="icon">🏙️</div><h3>Bouwen aan Bendemen City</h3><p>Bouw mee aan onze eigen stad: van gezellige huizen en winkels tot indrukwekkende pleinen en geheime plekken. Werk samen met andere spelers, geef de stad jouw stijl en help Bendemen City uitgroeien tot een wereld waar iedereen zich thuis voelt.</p></article><article class="card"><div class="icon">🧱</div><h3>OneBlock</h3><p>Begin met één blok en bouw je wereld steeds verder uit. Ontdek nieuwe uitdagingen, verzamel grondstoffen en kijk hoe ver jij kunt komen.</p></article></div><p><a class="btn" href="https://map.hvmc.nl/" target="_blank" rel="noopener noreferrer">Bekijk Stads Map →</a><a class="btn" href="/regels">Bekijk Server Regels →</a></p></section>
 
-<section class="section" id="aanmelden"><div class="form-wrap"><div><div class="kicker">Word onderdeel van de Helden Club</div><h2>Aanmelden</h2><p>Wil je meedoen? Vul alle velden in. Je aanvraag wordt veilig naar <strong>info@bendemen.nl</strong> gestuurd.</p><p class="disclaimer"><strong>Ben je jonger dan 18 jaar?</strong> Vul dan het e-mailadres van je ouder/verzorger in. Gebruik geen wachtwoorden of andere onnodige gevoelige gegevens.</p></div><form class="form" id="application-form"><label for="minecraft_name">Minecraft naam *</label><input id="minecraft_name" name="minecraft_name" required maxlength="100" placeholder="Jouw Minecraft-naam"><label for="email">E-mailadres *</label><input id="email" name="email" type="email" required maxlength="254" placeholder="jij@voorbeeld.nl"><label for="motivation">Speelmotivatie *</label><textarea id="motivation" name="motivation" required maxlength="5000" placeholder="Waarom wil je op Hero's Vault spelen?"></textarea><fieldset class="platform-field"><legend>Op welk platform speel je? *</legend><label><input type="radio" name="platform" value="Java Edition" required> PC Java Edition <span>(PC Java Edition)</span></label><label><input type="radio" name="platform" value="Bedrock Edition" required> Bedrock Edition <span>(Playstation, Xbox, Switch, Telefoon/Tablet &amp; PC Bedrock Edition)</span></label></fieldset><label class="rules-agreement"><input type="checkbox" name="rules_agreement" value="1" required> Ik ga akkoord met de <a href="/regels">Server Regels</a>.</label><div class="hp-field" aria-hidden="true"><label for="website">Website</label><input id="website" type="text" name="website" tabindex="-1" autocomplete="off"></div><button class="btn" type="submit" id="submit-button">Aanmelding versturen</button><div class="status" id="form-status" role="status" aria-live="polite"></div></form></div></section>
+<section class="section" id="aanmelden"><div class="form-wrap"><div><div class="kicker">Word onderdeel van de Helden Club</div><h2>Aanmelden</h2><p>Wil je meedoen? Vul alle velden in. Je aanvraag wordt veilig naar <strong>info@bendemen.nl</strong> gestuurd.</p><p class="disclaimer"><strong>Ben je jonger dan 18 jaar?</strong> Vul dan het e-mailadres van je ouder/verzorger in. Gebruik geen wachtwoorden of andere onnodige gevoelige gegevens.</p></div><form class="form" id="application-form" method="post" action="/send.php"><label for="minecraft_name">Minecraft naam *</label><input id="minecraft_name" name="minecraft_name" required maxlength="100" placeholder="Jouw Minecraft-naam"><label for="email">E-mailadres *</label><input id="email" name="email" type="email" required maxlength="254" placeholder="jij@voorbeeld.nl"><label for="motivation">Speelmotivatie *</label><textarea id="motivation" name="motivation" required maxlength="5000" placeholder="Waarom wil je op Hero's Vault spelen?"></textarea><fieldset class="platform-field"><legend>Op welk platform speel je? *</legend><label><input type="radio" name="platform" value="Java Edition" required> PC Java Edition <span>(PC Java Edition)</span></label><label><input type="radio" name="platform" value="Bedrock Edition" required> Bedrock Edition <span>(Playstation, Xbox, Switch, Telefoon/Tablet &amp; PC Bedrock Edition)</span></label></fieldset><label class="rules-agreement"><input type="checkbox" name="rules_agreement" value="1" required> Ik ga akkoord met de <a href="/regels">Server Regels</a>.</label><div class="hp-field" aria-hidden="true"><label for="website">Website</label><input id="website" type="text" name="website" tabindex="-1" autocomplete="off"></div><button class="btn" type="submit" id="submit-button">Aanmelding versturen</button><div class="status" id="form-status" role="status" aria-live="polite"></div></form></div></section>
 <section class="section" id="kennisbank"><div class="kicker">Leer & ontdek</div><h2>Kennisbank Hero's Vault</h2><p>Vind hieronder snel de uitleg die je zoekt.</p><div class="tabs" role="tablist"><button class="tab active" type="button" data-tab="incident">⚠️ Aanvaring gehad of Narigheid meegemaakt?</button><button class="tab" type="button" data-tab="join">🎮 Hoe join ik de server?</button><button class="tab" type="button" data-tab="commands">⌨️ Hoe typ ik commands?</button><button class="tab" type="button" data-tab="contact">📞 Kom je er niet uit?</button></div>
 <div id="incident" class="tab-panel active"><div class="incident"><h3>Aanvaring gehad of Narigheid meegemaakt?</h3><p>Neem zo snel mogelijk contact op via WhatsApp.</p><a class="whatsapp-btn" href="https://wa.me/31683771524" target="_blank" rel="noopener">💬 Neem contact op via WhatsApp</a><p class="disclaimer"><strong>Onder de 18?</strong> Laat je ouders meekijken en laat hen contact opnemen.</p><p><strong>Vertel het volgende:</strong></p><ul class="incident-list"><li><strong>Spelers Naam van de tegenpartij</strong></li><li><strong>Wat is er gebeurd</strong></li><li><strong>Datum en Tijd van gebeurtenis</strong> — ongeveer mag ook, maar probeer zo precies mogelijk te zijn.</li><li><strong>Screenshots/Bewijs</strong> — optioneel maar wel aanbevolen.</li></ul></div></div>
 <div id="join" class="tab-panel"><div class="card"><h3>Hoe join ik de server?</h3><p><strong>Let op: je moet al toegevoegd zijn aan de whitelist voordat je kunt spelen.</strong></p><div class="device-tabs"><button class="device-tab active" type="button" data-device="console">🎮 Xbox / Playstation / Switch</button><button class="device-tab" type="button" data-device="mobile">📱 Mobiel / Tablet</button><button class="device-tab" type="button" data-device="java">💻 PC Java Edition</button><button class="device-tab" type="button" data-device="windows">🪟 PC Bedrock Edition</button></div><div id="console" class="device-panel"><h4>Playstation / Xbox / Switch</h4><p>Je hebt een Microsoft-account en een online abonnement van de betreffende console nodig.</p><p><strong>Stap 1</strong> — Voeg de speler <strong>SpeelHVMC</strong> toe.</p><p><a class="btn" href="https://play.xbox.com/user/SpeelHVMC" target="_blank" rel="noopener">Bekijk account</a></p><p><strong>Stap 2</strong> — Nadat deze bot je automatisch heeft geaccepteerd, staat hij bij je vriendenlijst en stuurt hij je de eerste keer een invite.</p><p><strong>Stap 3</strong> — De server staat als een wereld van <strong>SpeelHVMC</strong> als het goed is bij vrienden of LAN-games.</p><p><strong>Stap 4</strong> — Verbind met de wereld van <strong>SpeelHVMC</strong>.</p><p><strong>Stap 5</strong> — Spelen maar!</p><p><strong>Let op!</strong> Als je na de laatste keer dat je speelt 14 dagen niet hebt gespeeld, moet je SpeelHVMC opnieuw toevoegen wanneer je weer gaat spelen.</p></div><div id="mobile" class="device-panel" hidden><h4>Mobiel / Tablet</h4><p><strong>Stap 1</strong> — Ga naar de tab Servers.</p><p><strong>Stap 2</strong> — Klik op Voeg een server toe.</p><p><strong>Stap 3</strong> — IP: <strong>play.hvmc.nl</strong> · Poort: <strong>19132</strong></p><p><strong>Stap 4</strong> — Klik op Server toevoegen.</p><p><strong>Stap 5</strong> — Klik op Spelen en spelen maar!</p></div><div id="java" class="device-panel" hidden><h4>Computer — PC Java Edition</h4><p><strong>Stap 1</strong> — Start PC Java Edition met minimaal versie <strong>26.3</strong>.</p><p><strong>Stap 2</strong> — Open Multiplayer.</p><p><strong>Stap 3</strong> — Klik op Add Server. Naam: <strong>HVMC</strong> · IP: <strong>play.hvmc.nl</strong>.</p><p><strong>Stap 4</strong> — Klik op Done.</p><p><strong>Stap 5</strong> — Klik op Join Server en spelen maar!</p></div><div id="windows" class="device-panel" hidden><h4>Computer — PC Bedrock Edition</h4><p><strong>Stap 1</strong> — Ga naar de tab Servers.</p><p><strong>Stap 2</strong> — Klik op Voeg een server toe.</p><p><strong>Stap 3</strong> — IP: <strong>play.hvmc.nl</strong> · Poort: <strong>19132</strong>.</p><p><strong>Stap 4</strong> — Klik op Server toevoegen.</p><p><strong>Stap 5</strong> — Klik op Spelen en spelen maar!</p></div></div></div>
@@ -162,7 +162,7 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
 </div>
 <div class="form-wrap" id="school-offerte" style="margin-top:32px;scroll-margin-top:100px">
 <div><h3>Vraag een offerte aan</h3><p>Stel je eigen combinatie van pc-licenties en Minecraft-accounts samen. Je ontvangt een offerte per e-mail. Een aanvraag is vrijblijvend.</p><p class="disclaimer">Vul alleen zakelijke contactgegevens in, geen gegevens van leerlingen. Bekijk onze <a href="/privacy">privacyverklaring</a>.</p></div>
-<form class="form" id="quote-form" action="quote.php" method="post">
+<form class="form" id="quote-form" action="/quote.php" method="post">
 <label for="quote-organization">Naam school of organisatie *</label><input id="quote-organization" name="organization" required maxlength="160" autocomplete="organization">
 <label for="quote-contact">Contactpersoon *</label><input id="quote-contact" name="contact" required maxlength="120" autocomplete="name">
 <label for="quote-email">Zakelijk e-mailadres *</label><input id="quote-email" name="email" type="email" required maxlength="254" autocomplete="email">
@@ -188,76 +188,42 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
  </div>
  <div class="footer-bottom"><span>© 2026 Hero's Vault (HVMC)</span><span>Een veilige plek om te spelen, bouwen en held te worden.</span></div>
 </footer>
-<script>const tabs=document.querySelectorAll('.tab');tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab-panel').forEach(x=>x.classList.remove('active'));t.classList.add('active');document.getElementById(t.dataset.tab).classList.add('active')}));const deviceTabs=document.querySelectorAll('.device-tab');deviceTabs.forEach(t=>t.addEventListener('click',()=>{deviceTabs.forEach(x=>x.classList.remove('active'));document.querySelectorAll('.device-panel').forEach(x=>x.hidden=true);t.classList.add('active');document.getElementById(t.dataset.device).hidden=false}));const menuToggle=document.querySelector('.menu-toggle'),nav=document.querySelector('nav'),mobileNav=document.querySelector('#mobile-nav-links');menuToggle?.addEventListener('click',()=>{const open=!nav.classList.contains('mobile-menu-open');nav.classList.toggle('mobile-menu-open',open);if(mobileNav)mobileNav.style.display=open?'flex':'none';menuToggle.setAttribute('aria-expanded',String(open));menuToggle.innerHTML=open?'✕ <span>Sluiten</span>':'☰ <span>Menu</span>'});const navLinks=document.querySelectorAll('.nav-link'),sections=[...navLinks].map(a=>document.getElementById(a.dataset.section)).filter(Boolean),updateNav=()=>{const marker=(document.querySelector('nav')?.getBoundingClientRect().height||0)+110;let current='home';for(const section of sections){if(section.getBoundingClientRect().top<=marker)current=section.id;else break}if(scrollY+innerHeight>=document.documentElement.scrollHeight-8)current=sections.at(-1)?.id||current;navLinks.forEach(a=>a.classList.toggle('active',a.dataset.section===current));};addEventListener('scroll',updateNav,{passive:true});addEventListener('resize',updateNav,{passive:true});addEventListener('hashchange',updateNav);const routeMap={home:'/',gamemodes:'/gamemodes','server-regels':'/regels',regels:'/regels',aanmelden:'/aanmelden',kennisbank:'/kennisbank',partners:'/partners',doneren:'/doneren'};navLinks.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const target=document.getElementById(a.dataset.section);if(target)target.scrollIntoView({behavior:'smooth',block:'start'});history.pushState(null,'',routeMap[a.dataset.section]||'/');navLinks.forEach(x=>x.classList.remove('active'));a.classList.add('active');if(window.innerWidth<=700){nav.classList.remove('mobile-menu-open');if(mobileNav)mobileNav.style.display='none';menuToggle?.setAttribute('aria-expanded','false');if(menuToggle)menuToggle.innerHTML='☰ <span>Menu</span>';}}));const pathSection=Object.keys(routeMap).find(key=>location.pathname.replace(/^\/+|\/+$/g,'')===key);const hashSection=location.hash.replace(/^#/,'');const initialSection=pathSection||hashSection||'home';const initialTarget=document.getElementById(initialSection);if(initialTarget&&initialSection!=='home')setTimeout(()=>initialTarget.scrollIntoView({behavior:'auto',block:'start'}),0);updateNav();const form=document.getElementById('application-form'),status=document.getElementById('form-status'),button=document.getElementById('submit-button');form.addEventListener('submit',async e=>{e.preventDefault();status.className='status';status.textContent='Aanmelding wordt verzonden…';button.disabled=true;try{const r=await fetch('send.php',{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}),data=await r.json();if(!r.ok||!data.ok)throw Error(data.message||'Verzenden mislukt.');status.className='status success';status.textContent=data.message;form.reset()}catch(err){status.className='status error';status.textContent=err.message||'Er ging iets mis. Probeer het later opnieuw.'}finally{button.disabled=false}});</script>
+<script>const tabs=document.querySelectorAll('.tab');tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab-panel').forEach(x=>x.classList.remove('active'));t.classList.add('active');document.getElementById(t.dataset.tab).classList.add('active')}));const deviceTabs=document.querySelectorAll('.device-tab');deviceTabs.forEach(t=>t.addEventListener('click',()=>{deviceTabs.forEach(x=>x.classList.remove('active'));document.querySelectorAll('.device-panel').forEach(x=>x.hidden=true);t.classList.add('active');document.getElementById(t.dataset.device).hidden=false}));const menuToggle=document.querySelector('.menu-toggle'),nav=document.querySelector('nav'),mobileNav=document.querySelector('#mobile-nav-links');menuToggle?.addEventListener('click',()=>{const open=!nav.classList.contains('mobile-menu-open');nav.classList.toggle('mobile-menu-open',open);if(mobileNav)mobileNav.style.display=open?'flex':'none';menuToggle.setAttribute('aria-expanded',String(open));menuToggle.innerHTML=open?'✕ <span>Sluiten</span>':'☰ <span>Menu</span>'});const navLinks=document.querySelectorAll('.nav-link'),sections=[...navLinks].map(a=>document.getElementById(a.dataset.section)).filter(Boolean),updateNav=()=>{const marker=(document.querySelector('nav')?.getBoundingClientRect().height||0)+110;let current='home';for(const section of sections){if(section.getBoundingClientRect().top<=marker)current=section.id;else break}if(scrollY+innerHeight>=document.documentElement.scrollHeight-8)current=sections.at(-1)?.id||current;navLinks.forEach(a=>a.classList.toggle('active',a.dataset.section===current));};addEventListener('scroll',updateNav,{passive:true});addEventListener('resize',()=>{if(window.innerWidth>700){nav.classList.remove('mobile-menu-open');if(mobileNav)mobileNav.style.removeProperty('display');menuToggle?.setAttribute('aria-expanded','false');if(menuToggle)menuToggle.innerHTML='☰ <span>Menu</span>';}updateNav();},{passive:true});addEventListener('hashchange',updateNav);const routeMap={home:'/',gamemodes:'/gamemodes','server-regels':'/regels',regels:'/regels',aanmelden:'/aanmelden',kennisbank:'/kennisbank','school-launcher':'/school-launcher',partners:'/partners',doneren:'/doneren'};navLinks.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const target=document.getElementById(a.dataset.section);if(target)target.scrollIntoView({behavior:'smooth',block:'start'});const route=routeMap[a.dataset.section]||'/';if(location.pathname!==route||location.hash)history.pushState(null,'',route);navLinks.forEach(x=>x.classList.remove('active'));a.classList.add('active');if(window.innerWidth<=700){nav.classList.remove('mobile-menu-open');if(mobileNav)mobileNav.style.display='none';menuToggle?.setAttribute('aria-expanded','false');if(menuToggle)menuToggle.innerHTML='☰ <span>Menu</span>';}}));const restoreSection=()=>{const path=location.pathname.replace(/\/$/,'')||'/';const pathSection=Object.keys(routeMap).find(key=>routeMap[key]===path);const hashSection=location.hash.slice(1);const target=document.getElementById(hashSection||pathSection||'home');if(target)target.scrollIntoView({behavior:'instant',block:'start'});updateNav();};if('scrollRestoration' in history)history.scrollRestoration='manual';addEventListener('popstate',restoreSection);if(location.pathname!=='/'||location.hash)setTimeout(restoreSection,0);updateNav();const form=document.getElementById('application-form'),status=document.getElementById('form-status'),button=document.getElementById('submit-button');form.addEventListener('submit',async e=>{e.preventDefault();status.className='status';status.textContent='Aanmelding wordt verzonden…';button.disabled=true;try{const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}),data=await r.json();if(!r.ok||!data.ok)throw Error(data.message||'Verzenden mislukt.');status.className='status success';status.textContent=data.message;form.reset()}catch(err){status.className='status error';status.textContent=err.message||'Er ging iets mis. Probeer het later opnieuw.'}finally{button.disabled=false}});</script>
 
-          <script>
-          document.addEventListener('DOMContentLoaded',()=>{
-            document.querySelectorAll('.recognition-track,.other-partner-track').forEach(track=>{
-              const existing=[...track.children];
-              if(!existing.length) return;
-              let firstGroup=existing.find(el=>el.classList.contains('track-group'));
-              if(!firstGroup){
-                firstGroup=document.createElement('div');
-                firstGroup.className='partner-slider-set';
-                existing.forEach(el=>firstGroup.appendChild(el));
-              }else{
-                firstGroup.classList.add('partner-slider-set');
-              }
-              const clone=firstGroup.cloneNode(true);
-              track.replaceChildren(firstGroup,clone);
-              track.classList.add('seamless-ready');
-            });
-          });
-          </script>
+          
 
 
 <script>
 (() => {
-  const waitForImages = async track => {
-    const images = Array.from(track.querySelectorAll('img'));
-    await Promise.all(images.map(img => {
-      if (img.complete) return img.decode ? img.decode().catch(() => {}) : Promise.resolve();
-      return new Promise(resolve => {
-        img.addEventListener('load', resolve, {once:true});
-        img.addEventListener('error', resolve, {once:true});
-      });
-    }));
+  const updateTrack = track => {
+    let source = track.firstElementChild;
+    if (!source) return;
+    if (track.dataset.marqueeReady !== '1') {
+      const clone = source.cloneNode(true);
+      clone.setAttribute('aria-hidden','true');
+      clone.querySelectorAll('a,button,input,[tabindex]').forEach(el => el.tabIndex = -1);
+      track.replaceChildren(source,clone);
+      track.dataset.marqueeReady='1';
+    }
+    const distance = source.getBoundingClientRect().width;
+    if (distance > 0) track.style.setProperty('--marquee-distance', '-' + distance + 'px');
+    track.style.animation = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'none' : 'partner-marquee-pixel 22s linear infinite';
   };
-  const setup = async track => {
-    if (!track) return;
-    Array.from(track.children).filter(item => item.dataset.marqueeClone === '1').forEach(item => item.remove());
-    const originals = Array.from(track.children);
-    if (!originals.length) return;
-    await waitForImages(track);
-    originals.forEach(item => { const clone=item.cloneNode(true); clone.dataset.marqueeClone='1'; track.appendChild(clone); });
-    const firstSet=Array.from(track.children).slice(0,originals.length);
-    const distance=firstSet.reduce((sum,item)=>sum+item.getBoundingClientRect().width,0);
-    if(!distance)return;
-    track.style.setProperty('--marquee-distance',`-${distance}px`);
-    track.style.animation='partner-marquee-pixel 22s linear infinite';
-  };
-  let resizeTimer;
-  const init=()=>{
-    document.querySelectorAll('.recognition-track,.other-partner-track').forEach(setup);
-    document.querySelectorAll('.recognitions,.other-partners').forEach(container=>{
-      const track=container.querySelector('.recognition-track,.other-partner-track');
-      if(!track || container.dataset.marqueeBound==='1') return;
-      container.dataset.marqueeBound='1';
-      container.addEventListener('pointerenter',e=>{
-        if(e.pointerType==='mouse') track.style.animationPlayState='paused';
-      });
-      container.addEventListener('pointerleave',e=>{
-        if(e.pointerType==='mouse') track.style.animationPlayState='running';
-      });
-      container.addEventListener('pointerdown',e=>{
-        if(e.pointerType!=='mouse') track.style.animationPlayState='running';
-      });
-      container.addEventListener('click',()=>{ track.style.animationPlayState='running'; });
-    });
-  };
+  const init = () => document.querySelectorAll('.recognition-track,.other-partner-track').forEach(track => {
+    updateTrack(track);
+    if (track.dataset.marqueeBound === '1') return;
+    track.dataset.marqueeBound = '1';
+    const container=track.parentElement;
+    container.addEventListener('pointerenter', () => track.style.animationPlayState='paused');
+    container.addEventListener('pointerleave', () => track.style.animationPlayState='running');
+    container.addEventListener('focusin', () => track.style.animationPlayState='paused');
+    container.addEventListener('focusout', e => {if(!container.contains(e.relatedTarget))track.style.animationPlayState='running';});
+    track.querySelectorAll('img').forEach(img=>img.addEventListener('load',()=>updateTrack(track),{once:true}));
+  });
+  let timer;
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
   addEventListener('load',init,{once:true});
-  addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(init,150)},{passive:true});
+  addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(init,150)},{passive:true});
 })();
 </script>
 
@@ -298,7 +264,7 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
 
   const readConsent = () => {
     const item = document.cookie.split('; ').find(row => row.startsWith(CONSENT_COOKIE + '='));
-    return item ? decodeURIComponent(item.split('=').slice(1).join('=')) : null;
+    try { return item ? decodeURIComponent(item.split('=').slice(1).join('=')) : null; } catch { return null; }
   };
   const saveConsent = value => {
     const secure = location.protocol === 'https:' ? '; Secure' : '';

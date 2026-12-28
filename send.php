@@ -1,7 +1,9 @@
 <?php
 header('Content-Type: application/json; charset=utf-8');
+header('Cache-Control: no-store');
 
-if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
+    header('Allow: POST');
     http_response_code(405);
     echo json_encode(['ok' => false, 'message' => 'Ongeldige aanvraag.']);
     exit;
@@ -13,6 +15,13 @@ if (!empty($_POST['website'])) {
     exit;
 }
 
+foreach (['minecraft_name', 'email', 'motivation', 'platform', 'rules_agreement'] as $name) {
+    if (isset($_POST[$name]) && !is_string($_POST[$name])) {
+        http_response_code(422);
+        echo json_encode(['ok' => false, 'message' => 'Vul alle velden correct in.']);
+        exit;
+    }
+}
 $minecraft = trim((string)($_POST['minecraft_name'] ?? ''));
 $email = trim((string)($_POST['email'] ?? ''));
 $motivation = trim((string)($_POST['motivation'] ?? ''));
@@ -20,7 +29,7 @@ $platform = trim((string)($_POST['platform'] ?? ''));
 $rulesAgreement = (string)($_POST['rules_agreement'] ?? '');
 
 $allowedPlatforms = ['Java Edition', 'Bedrock Edition'];
-if ($minecraft === '' || $motivation === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || !in_array($platform, $allowedPlatforms, true) || $rulesAgreement !== '1') {
+if ($minecraft === '' || $motivation === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n]/', $email) || !in_array($platform, $allowedPlatforms, true) || $rulesAgreement !== '1') {
     http_response_code(422);
     echo json_encode(['ok' => false, 'message' => 'Vul alle velden correct in.']);
     exit;
