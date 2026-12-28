@@ -139,7 +139,9 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
 <article class="card"><h3>1–10 pc-licenties</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€ 2,00</div><p><strong>Per licentie per maand</strong></p></article>
 <article class="card"><h3>11–50 pc-licenties</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€ 1,50</div><p><strong>Per licentie per maand</strong></p></article>
 <article class="card"><h3>51–100 pc-licenties</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€ 1,00</div><p><strong>Per licentie per maand</strong></p></article>
-<article class="card"><h3>Onbeperkte pc-licenties</h3><div style="font-size:clamp(26px,4vw,36px);font-weight:800;color:#172019">Op aanvraag</div><p>Ook onbeperkte pc-licenties zijn beschikbaar. Neem contact op voor een passend aanbod, ook bij meer dan 100 licenties.</p><a class="btn" href="mailto:info@bendemen.nl?subject=Aanvraag%20onbeperkte%20HVMC%20PC-licenties">Offerte aanvragen</a></article>
+<article class="card"><h3>101–250 pc-licenties</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€ 0,50</div><p><strong>Per licentie per maand</strong></p></article>
+<article class="card"><h3>251–500+ pc-licenties</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€ 0,25</div><p><strong>Per licentie per maand</strong></p><p>Ook bij meer dan 500 licenties.</p></article>
+<article class="card"><h3>Onbeperkte pc-licenties</h3><div style="font-size:clamp(26px,4vw,36px);font-weight:800;color:#172019">Op aanvraag</div><p>Onbeperkte pc-licenties zijn beschikbaar. Vraag een offerte op maat aan.</p><a class="btn" href="#school-offerte" data-quote-unlimited>Offerte aanvragen</a></article>
 </div>
 <p class="muted">Het staffeltarief geldt voor alle pc-licenties binnen het afgenomen aantal.</p>
 <article class="card" style="margin-top:20px"><h3>Minecraft-account</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€ 20</div><p><strong>€ 20 eenmalig per Minecraft-account</strong></p><p>Maximaal 1.000 Minecraft-accounts per organisatie. Een Minecraft-account wordt via de accountpool beschikbaar gesteld aan een geactiveerde pc. Het aantal beschikbare accounts bepaalt hoeveel leerlingen tegelijk kunnen spelen. De aanschafkosten van Minecraft-accounts zijn eenmalig en staan los van de maandelijkse pc-licenties.</p></article>
@@ -149,7 +151,23 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
 <h3>Succesvol ingezet bij de Leergroep van Stichting Superhelden</h3>
 <p>De HVMC School Launcher wordt succesvol ingezet bij de <strong>Leergroep van Stichting Superhelden</strong>. Daar ondersteunt het systeem het gebruik van Minecraft op laptops in een omgeving waarin kinderen niet zelf allerlei andere zaken hoeven te installeren, openen of instellen.</p>
 <p>Ook scholen en organisaties die veel laptops of andere computers beheren, kunnen informeren naar de mogelijkheden van dit systeem.</p>
-<a class="btn" href="mailto:info@bendemen.nl?subject=Interesse%20in%20de%20HVMC%20School%20Launcher">Informeer naar de School Launcher</a>
+<a class="btn" href="#school-offerte">Offerte aanvragen</a>
+</div>
+<div class="form-wrap" id="school-offerte" style="margin-top:32px;scroll-margin-top:100px">
+<div><h3>Vraag een offerte aan</h3><p>Stel je eigen combinatie van pc-licenties en Minecraft-accounts samen. Je ontvangt een offerte per e-mail. Een aanvraag is vrijblijvend.</p><p class="disclaimer">Vul alleen zakelijke contactgegevens in, geen gegevens van leerlingen. Bekijk onze <a href="/privacy">privacyverklaring</a>.</p></div>
+<form class="form" id="quote-form" action="quote.php" method="post">
+<label for="quote-organization">Naam school of organisatie *</label><input id="quote-organization" name="organization" required maxlength="160" autocomplete="organization">
+<label for="quote-contact">Contactpersoon *</label><input id="quote-contact" name="contact" required maxlength="120" autocomplete="name">
+<label for="quote-email">Zakelijk e-mailadres *</label><input id="quote-email" name="email" type="email" required maxlength="254" autocomplete="email">
+<label for="quote-phone">Telefoonnummer (optioneel)</label><input id="quote-phone" name="phone" type="tel" maxlength="40" autocomplete="tel">
+<fieldset class="platform-field"><legend>Type pc-licentie *</legend><label><input type="radio" name="license_type" value="fixed" checked required> Vast aantal</label><label><input type="radio" name="license_type" value="unlimited" required> Onbeperkt (op aanvraag)</label></fieldset>
+<div id="quote-pc-field"><label for="quote-pcs">Aantal pc-licenties *</label><input id="quote-pcs" name="pc_count" type="number" min="1" max="1000000" step="1" value="10" required></div>
+<label for="quote-accounts">Aantal Minecraft-accounts (0–1.000) *</label><input id="quote-accounts" name="account_count" type="number" min="0" max="1000" step="1" value="0" required>
+<div class="disclaimer" id="quote-estimate" role="status" aria-live="polite"></div>
+<label for="quote-notes" style="margin-top:18px">Opmerkingen (optioneel)</label><textarea id="quote-notes" name="notes" maxlength="2000" placeholder="Bijvoorbeeld aantal locaties of gewenste startdatum."></textarea>
+<div class="hp-field" aria-hidden="true"><label for="quote-website">Website</label><input id="quote-website" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="btn" type="submit" id="quote-submit">Offerte aanvragen</button><div class="status" id="quote-status" role="status" aria-live="polite"></div>
+</form>
 </div>
 </section>
 <section class="section" id="partners"><div class="kicker">Samen sterker</div><h2>Partners & erkenningen</h2><div class="partners"><div class="partner"><h3>Hoofd Partner</h3><a class="partner-logo-link" href="https://www.stichtingsuperhelden.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Stichting Superhelden"><img src="Partners/stichtingsuperhelden.png" alt="Stichting Superhelden"></a></div><div class="partner"><h3>Overige Partners</h3><div class="other-partners"><div class="other-partner-track"><div class="track-group"><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen"><picture><source srcset="Partners/bendemen.avif" type="image/avif"><img src="Partners/bendemen.png" alt="Bendemen"></picture></a></div><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen Studios"><picture><source srcset="Partners/bendemenstudios.avif" type="image/avif"><img src="Partners/bendemenstudios.png" alt="Bendemen Studios"></picture></a></div></div><div class="track-group"><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen"><picture><source srcset="Partners/bendemen.avif" type="image/avif"><img src="Partners/bendemen.png" alt="Bendemen"></picture></a></div><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen Studios"><picture><source srcset="Partners/bendemenstudios.avif" type="image/avif"><img src="Partners/bendemenstudios.png" alt="Bendemen Studios"></picture></a></div></div></div></div></div><div style="padding-top:15px"><h3>Erkend door</h3><div class="recognitions"><div class="recognition-track"><div class="track-group"><div class="recognition-slide"><a href="https://www.stichtingsuperhelden.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Stichting Superhelden"><img src="Partners/stichtingsuperhelden.png" alt="Stichting Superhelden"></a></div><div class="recognition-slide"><a href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen"><picture><source srcset="Partners/bendemen.avif" type="image/avif"><img src="Partners/bendemen.png" alt="Bendemen"></picture></a></div><div class="recognition-slide"><a href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen Studios"><picture><source srcset="Partners/bendemenstudios.avif" type="image/avif"><img src="Partners/bendemenstudios.png" alt="Bendemen Studios"></picture></a></div></div><div class="track-group"><div class="recognition-slide"><a href="https://www.stichtingsuperhelden.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Stichting Superhelden"><img src="Partners/stichtingsuperhelden.png" alt="Stichting Superhelden"></a></div><div class="recognition-slide"><a href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen"><picture><source srcset="Partners/bendemen.avif" type="image/avif"><img src="Partners/bendemen.png" alt="Bendemen"></picture></a></div><div class="recognition-slide"><a href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Bezoek Bendemen Studios"><picture><source srcset="Partners/bendemenstudios.avif" type="image/avif"><img src="Partners/bendemenstudios.png" alt="Bendemen Studios"></picture></a></div></div></div></div></div><div class="partner-contact"><div class="partner-contact-icon">✉</div><div><h3>Ook samenwerken met Hero's Vault?</h3><p>Wil je Partner worden of Hero's Vault als Veilige en Leerzame omgeving erkennen?</p><div class="partner-contact-links"><span>Mail: <a href="mailto:info@bendemen.nl">info@bendemen.nl</a></span><span>WhatsApp: <a href="https://wa.me/31683771524" target="_blank" rel="noopener">+31 06 8377 1524</a></span></div></div></div></div></section>
@@ -340,5 +358,53 @@ nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);paddin
 document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('a[href="/#hvmc-cookie-settings"]').forEach(link=>link.addEventListener('click',()=>{sessionStorage.setItem('hvmc-open-cookie-settings','1')}));if(location.hash==='#hvmc-cookie-settings'){document.getElementById('hvmc-cookie-settings')?.click()}});
 </script>
 
+<script>
+(() => {
+  const form = document.getElementById('quote-form');
+  const pcs = document.getElementById('quote-pcs');
+  const accountCount = document.getElementById('quote-accounts');
+  const estimate = document.getElementById('quote-estimate');
+  const status = document.getElementById('quote-status');
+  const submit = document.getElementById('quote-submit');
+  const money = new Intl.NumberFormat('nl-NL', {style:'currency',currency:'EUR'});
+  function pcRateCents(quantity) {
+    return quantity <= 10 ? 200 : quantity <= 50 ? 150 : quantity <= 100 ? 100 : quantity <= 250 ? 50 : 25;
+  }
+  function updateEstimate() {
+    const unlimited = form.elements.license_type.value === 'unlimited';
+    pcs.disabled = unlimited; pcs.required = !unlimited;
+    document.getElementById('quote-pc-field').hidden = unlimited;
+    const accounts = Number(accountCount.value);
+    const pcCount = Number(pcs.value);
+    if (!accountCount.checkValidity() || (!unlimited && !pcs.checkValidity())) {
+      estimate.textContent = 'Vul geldige aantallen in om de prijs te berekenen.'; return;
+    }
+    const parts = [unlimited ? 'PC-licenties: op aanvraag' : 'PC-licenties: ' + money.format(pcCount * pcRateCents(pcCount) / 100) + ' per maand',
+      'Minecraft-accounts: ' + money.format(accounts * 20) + ' eenmalig',
+      'Maximaal ' + (unlimited ? accounts : Math.min(pcCount, accounts)) + ' gelijktijdige spelers (bij beschikbare accounts).'];
+    estimate.replaceChildren(...parts.map(text => {const line=document.createElement('div');line.textContent=text;return line;}));
+  }
+  form.addEventListener('input', updateEstimate);
+  form.addEventListener('change', updateEstimate);
+  document.querySelectorAll('[data-quote-unlimited]').forEach(link => link.addEventListener('click', () => {
+    form.elements.license_type.value = 'unlimited'; updateEstimate();
+  }));
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!form.reportValidity() || submit.disabled) return;
+    submit.disabled = true; status.className = 'status'; status.textContent = 'Offerteaanvraag wordt verzonden…';
+    try {
+      const response = await fetch(form.action, {method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+      const data = await response.json();
+      if (!response.ok || !data.ok) throw new Error(data.message || 'Verzenden mislukt.');
+      status.className = 'status success'; status.textContent = data.message;
+      form.reset(); updateEstimate();
+    } catch (error) {
+      status.className = 'status error'; status.textContent = error.message || 'Er ging iets mis. Probeer het later opnieuw.';
+    } finally {submit.disabled = false;}
+  });
+  updateEstimate();
+})();
+</script>
 </body>
 </html>
