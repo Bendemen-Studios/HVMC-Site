@@ -1,10 +1,108 @@
 {
   "rewrites": [
-    { "source": "/gamemodes", "destination": "/index.html" },
-    { "source": "/server-regels", "destination": "/index.html" },
-    { "source": "/aanmelden", "destination": "/index.html" },
-    { "source": "/kennisbank", "destination": "/index.html" },
-    { "source": "/partners", "destination": "/index.html" },
-    { "source": "/doneren", "destination": "/index.html" }
+    {
+      "source": "/gamemodes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/server-regels",
+      "destination": "/server-regels.html"
+    },
+    {
+      "source": "/aanmelden",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/kennisbank",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/partners",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/doneren",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/cookies",
+      "destination": "/cookies.html"
+    },
+    {
+      "source": "/imprint",
+      "destination": "/imprint.html"
+    },
+    {
+      "source": "/disclaimer",
+      "destination": "/disclaimer.html"
+    },
+    {
+      "source": "/regels",
+      "destination": "/server-regels.html"
+    },
+    {
+      "source": "/school-launcher",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/gamemodes",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/aanmelden",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/kennisbank",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/school-launcher",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/partners",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/doneren",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/privacy",
+      "destination": "/en/privacy.html"
+    },
+    {
+      "source": "/en/cookies",
+      "destination": "/en/cookies.html"
+    },
+    {
+      "source": "/en/imprint",
+      "destination": "/en/imprint.html"
+    },
+    {
+      "source": "/en/disclaimer",
+      "destination": "/en/disclaimer.html"
+    },
+    {
+      "source": "/en/regels",
+      "destination": "/en/server-regels.html"
+    },
+    {
+      "source": "/en/server-regels",
+      "destination": "/en/server-regels.html"
+    }
   ]
 }

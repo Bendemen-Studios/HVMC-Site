@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<title>Hero's Vault</title>
+<meta name="description" content="Hero's Vault is a safe Minecraft server for children and young people.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hero's Vault">
+<meta property="og:title" content="Hero's Vault — Play together">
+<meta property="og:description" content="Discover Hero's Vault: a safe, welcoming Minecraft server to build, play and explore together.">
+<meta property="og:url" content="https://hvmc.nl/en/">
+<meta property="og:image" content="https://hvmc.nl/hvmcshare.png">
+<meta property="og:image:secure_url" content="https://hvmc.nl/hvmcshare.png">
+<meta property="og:image:alt" content="Hero's Vault — Play Minecraft together">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hero's Vault — Play together">
+<meta name="twitter:description" content="Discover Hero's Vault: a safe, welcoming Minecraft server to build, play and explore together.">
+<meta name="twitter:image" content="https://hvmc.nl/hvmcshare.png">
+<style>
+:root{color-scheme:light;--bg:#f7f8f4;--white:#fff;--ink:#172019;--muted:#607064;--gold:#c9962f;--gold2:#f0c75e;--line:#d9dfd5;--shadow:0 18px 50px #24302114}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,sans-serif;overflow-x:hidden}
+nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(10px);padding:10px 18px;border-bottom:2px solid #d8bd72;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:nowrap}
+.nav-brand{display:flex;align-items:center;flex:0 0 auto;text-decoration:none;border:0!important;padding:0!important}.nav-brand img{display:block;width:48px;height:48px;object-fit:contain}.nav-links{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;position:absolute;left:50%;transform:translateX(-50%);margin:0}.nav-links a{color:#334139;text-decoration:none;font-weight:700;padding:9px 10px;border-bottom:3px solid transparent;transition:.2s;white-space:nowrap}.menu-toggle{display:none;border:1px solid #c9962f;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#30230d;border-radius:9px;padding:9px 12px;font-weight:900;cursor:pointer;font-size:20px;line-height:1}.menu-toggle:focus-visible{outline:2px solid #8c6720;outline-offset:2px}.nav-links a:hover,.nav-links a.active{border-bottom-color:var(--gold)}
+.hero{min-height:620px;display:grid;place-items:center;text-align:center;padding:45px 18px;background:linear-gradient(#ffffffaa,#ffffff22),url('/hvmc-banner.jpg') center/cover no-repeat}
+.hero-box{width:min(850px,100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#ffffffdf;padding:clamp(28px,5vw,42px);border:1px solid #d8bd72;border-radius:24px;box-shadow:0 20px 70px #24302122}
+.logo{display:block;align-self:center;width:150px;height:150px;object-fit:contain;max-width:40vw;margin:0 auto 14px}
+.hero h1{font-size:clamp(42px,8vw,85px);line-height:1;margin:12px 0}.hero h1 span,.kicker{color:var(--gold)}.hero p,.section p{color:var(--muted);line-height:1.7;font-size:18px}
+.btn{display:inline-block;padding:14px 20px;margin:8px;border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#30230d;text-decoration:none;font-weight:800;border:1px solid #b18424;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn:disabled{opacity:.6;cursor:wait}
+.section{width:min(1250px,100%);margin:auto;padding:80px 22px}.section h2{font-size:clamp(28px,4vw,36px);margin:8px 0 16px}.cards,.contact-grid,.form-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card,.partner,.form{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow)}.card{transition:.25s}.card:hover{transform:translateY(-5px);border-color:#d3b05c}.icon{font-size:44px}
+.form-wrap{grid-template-columns:.85fr 1.15fr;gap:35px}.form{max-width:650px}.form label{display:block;font-weight:800;margin-bottom:7px}.form input,.form textarea{width:100%;padding:14px;margin:0 0 18px;background:#fbfcfa;color:var(--ink);border:1px solid #cbd4c8;border-radius:8px;font:inherit}.form input:focus,.form textarea:focus{outline:2px solid #d9bb6d}.form textarea{min-height:130px;resize:vertical}.platform-field{margin:0 0 18px;padding:16px;border:1px solid #cbd4c8;border-radius:8px;background:#fbfcfa}.platform-field legend{padding:0 6px;font-weight:800}.platform-field label{display:flex;align-items:flex-start;gap:9px;font-weight:700;margin:10px 0;line-height:1.45}.platform-field input[type="radio"]{width:auto;margin:3px 0 0;flex:0 0 auto}.platform-field label span{font-weight:400;color:var(--muted)}
+.disclaimer{font-size:13px!important;padding:14px;background:#fff8e8;border-left:3px solid var(--gold);border-radius:6px}.rules-book{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,38px);box-shadow:var(--shadow)}.rules-intro{display:flex;flex-direction:column;gap:6px;padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}.rules-intro strong{font-size:24px}.rules-intro span{color:var(--muted);line-height:1.6}.rules-intro small{color:#8c6720;font-weight:800}.rules-content{line-height:1.7}.rules-content h3{margin:30px 0 10px;padding-bottom:7px;border-bottom:1px solid #ead9aa;font-size:21px}.rules-content h4{margin:24px 0 8px;font-size:18px}.rules-content p{margin:0 0 10px;font-size:16px}.rules-index{columns:2;column-gap:30px;color:var(--muted);line-height:1.8}.rules-agreement{display:flex!important;align-items:flex-start;gap:10px;margin:2px 0 18px!important;font-weight:700!important;line-height:1.5}.rules-agreement input[type="checkbox"]{width:auto!important;margin:3px 0 0!important;flex:0 0 auto}.rules-agreement a{color:#8c6720}.hp-field{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.tabs,.device-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.tab,.device-tab{border:1px solid #d1d8cf;background:var(--white);color:#334139;border-radius:10px;padding:12px 16px;font-weight:800;cursor:pointer;text-align:left}.tab.active{background:var(--gold);border-color:#b18424;color:#30230d}.device-tab{background:#f8faf7;border-radius:9px;padding:10px 14px}.device-tab.active{background:var(--gold2);border-color:var(--gold);color:#30230d}.tab-panel{display:none}.tab-panel.active{display:block}
+.contact-card{padding:22px;background:var(--white);border:1px solid var(--line);border-radius:14px}.contact-card h3{margin-top:0}.contact-card a{color:#8c6720;font-weight:800}.incident{background:var(--white);border:1px solid #dec886;border-radius:18px;padding:30px;box-shadow:var(--shadow)}.incident h3{margin-top:0}.incident-list{line-height:1.8}
+.whatsapp-btn{display:inline-block;margin:10px 0 20px;padding:14px 20px;border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#30230d;text-decoration:none;font-weight:800;border:1px solid #b18424}
+.partners{display:flex;flex-direction:column;gap:20px}.partner{text-align:left}.partner-logo-link{display:flex;align-items:center;justify-content:center;width:100%;margin-top:18px}.partner-logo-link img{display:block;width:min(240px,68%);max-width:100%;height:auto;max-height:190px;object-fit:contain;margin:0 auto}.partner-logo-link picture{display:flex;align-items:center;justify-content:center;width:100%}
+.recognitions,.other-partners{overflow:hidden;position:relative;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:12px;width:100%;min-width:0}.recognition-track,.other-partner-track{display:flex;width:max-content;animation:partner-scroll 24s linear infinite;will-change:transform}.track-group{display:flex;flex:0 0 auto}.recognition-slide,.other-partner-slide{width:220px;min-width:220px;flex:0 0 220px;height:100px;display:flex;align-items:center;justify-content:center;padding:10px 22px;text-align:center}.recognition-slide img{display:block;width:195px;max-width:100%;max-height:82px;object-fit:contain}.other-partner-slide{height:88px;color:var(--muted);font-weight:700;font-size:16px;padding:10px 18px}.other-partner-logo-link{display:flex;align-items:center;justify-content:center;width:100%;height:100%;text-decoration:none}.other-partner-logo-link picture{display:flex;align-items:center;justify-content:center;width:100%;height:100%}.other-partner-logo-link picture img{display:block;width:210px;max-width:100%;height:85px;object-fit:contain;object-position:center;transition:transform .2s;filter:none!important;mix-blend-mode:normal;background:transparent}.other-partner-logo-link:hover img{transform:scale(1.04)}
+.other-partners:before,.recognitions:before,.other-partners:after,.recognitions:after{content:'';position:absolute;top:0;bottom:0;width:32px;z-index:2;pointer-events:none;background:linear-gradient(90deg,var(--white),transparent)}.other-partners:after,.recognitions:after{right:0;transform:scaleX(-1)}.other-partners:before,.recognitions:before{left:0}@keyframes partner-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.partner-contact{margin-top:18px;background:linear-gradient(135deg,#fffaf0,#f7edd5);border:1px solid #dec886;border-radius:18px;padding:22px 26px;display:flex;align-items:center;gap:18px;box-shadow:0 12px 35px #24302110}.partner-contact-icon{width:54px;height:54px;flex:0 0 54px;border:1px solid #c9962f;border-radius:50%;display:grid;place-items:center;color:#b17f1f;font-size:25px;background:#fffdf7;font-weight:800}.partner-contact h3{margin:0 0 7px}.partner-contact p{margin:0;color:var(--muted);line-height:1.6}.partner-contact-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:8px}.partner-contact a{color:#8c6720;font-weight:800}
+.motto{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}.motto-icon{width:17px;height:17px;object-fit:contain;display:block;flex:0 0 17px}.donate{background:linear-gradient(135deg,#fff8e8,#f5edd9);border:1px solid #dec886;border-radius:22px;padding:40px;text-align:center}.footer{text-align:center;padding:35px;border-top:1px solid var(--line);color:#718074;background:#eef1eb}.pixel{font-weight:900;letter-spacing:.14em}.status{margin-top:15px;font-weight:700}.status.success{color:#24723c}.status.error{color:#a83232}
+@media(max-width:700px){nav{justify-content:space-between;align-items:center;flex-direction:row;flex-wrap:nowrap;padding:8px 12px;gap:8px;position:sticky;overflow:visible}.nav-brand img{width:46px;height:46px}.menu-toggle{display:block;width:auto;position:absolute;left:50%;transform:translateX(-50%)}.nav-links{display:none;width:100%;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:3px;margin:0;padding:8px 12px;background:#fffffff2;border-bottom:2px solid #d8bd72;box-shadow:0 8px 18px #24302118;transform:none;z-index:20}.nav-links a{display:block;font-size:14px;padding:10px 9px;border-bottom:0;border-radius:8px;background:#f7f8f4}.nav.mobile-menu-open .nav-links{display:flex!important}.nav-links a:hover,.nav-links a.active{border-bottom:0;background:#fff1c9}.hero{min-height:520px;padding:28px 14px}.hero-box{border-radius:18px;padding:24px 18px}.logo{width:120px;height:120px;margin-bottom:10px}.hero h1{font-size:clamp(38px,12vw,62px)}.hero p,.section p{font-size:16px}.section{padding:55px 16px}.cards,.contact-grid,.form-wrap{grid-template-columns:1fr}.card,.partner,.form,.incident{padding:22px}.partner-logo-link img{width:min(210px,76%);max-height:165px}.tabs,.device-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.tabs::-webkit-scrollbar,.device-tabs::-webkit-scrollbar{display:none}.tab,.device-tab{flex:0 0 auto;font-size:14px}.tab-panel .card{padding:20px}.btn{width:calc(100% - 16px);margin:6px 8px}.recognition-slide,.other-partner-slide{width:200px;min-width:200px;flex-basis:200px}.other-partner-logo-link img{width:190px;height:78px;max-height:none}.partner-contact{align-items:flex-start;padding:20px}.partner-contact-links{flex-direction:column;gap:4px}.donate{padding:28px 20px}.motto{gap:6px}.motto-icon{width:15px;height:15px;flex-basis:15px}.rules-index{columns:1}.rules-book{padding:22px 18px}.rules-content p{font-size:15px}}
+@media(min-width:701px){#aanmelden,#gamemodes,#kennisbank,#partners,#doneren{scroll-margin-top:80px}}
+
+
+/* partner slider animation fix */
+.recognitions,.other-partners{overflow:hidden!important;position:relative;width:100%;min-width:0}
+.recognition-track,.other-partner-track{display:flex!important;width:max-content!important;will-change:transform;animation:partner-marquee-pixel 22s linear infinite}
+.recognition-slide,.other-partner-slide{flex:0 0 240px;width:240px}
+.recognition-slide picture{display:flex;align-items:center;justify-content:center;width:100%;height:100%}.recognition-slide picture img{display:block;width:210px;max-width:100%;height:85px;object-fit:contain;object-position:center;filter:none!important;mix-blend-mode:normal;background:transparent}
+.other-partner-logo-link{display:flex;align-items:center;justify-content:center;width:100%;height:100%;text-decoration:none}
+.other-partner-logo-link img{display:block;width:210px;max-width:100%;max-height:85px;object-fit:contain;filter:none!important;mix-blend-mode:normal;background:transparent}
+@keyframes partner-marquee-pixel{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--marquee-distance),0,0)}}
+@media(max-width:700px){.recognition-slide,.other-partner-slide{flex-basis:200px;width:200px}.other-partner-logo-link picture img{width:135px;max-height:62px}}
+.recognitions .recognition-track,.other-partners .other-partner-track{animation-play-state:running}
+@media (hover:hover) and (pointer:fine){.recognitions:hover .recognition-track,.other-partners:hover .other-partner-track{animation-play-state:paused}}
+
+
+/* Op telefoons zijn alle kennisbankcategorieën direct zichtbaar in een raster. */
+@media(max-width:700px){
+  #kennisbank .tabs,
+  #kennisbank .device-tabs{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+    overflow:visible;
+    padding-bottom:0;
+  }
+  #kennisbank .tab,
+  #kennisbank .device-tab{
+    display:flex;
+    align-items:center;
+    width:100%;
+    min-width:0;
+    min-height:64px;
+    padding:11px 10px;
+    font-size:13px;
+    line-height:1.35;
+    white-space:normal;
+    overflow-wrap:anywhere;
+  }
+}
+
+/* Cookiekeuze */
+.cookie-banner{position:fixed;left:18px;right:18px;bottom:18px;z-index:1000;max-width:760px;margin:0 auto;padding:22px;background:#fff;border:1px solid #d8bd72;border-radius:16px;box-shadow:0 12px 40px #17201930;display:none}
+.cookie-banner.is-visible{display:block}
+.cookie-banner h2{font-size:21px;margin:0 0 8px;color:#172019}
+.cookie-banner p{margin:0 0 14px;color:#607064;font-size:14px;line-height:1.55}
+.cookie-actions{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-actions button,.cookie-settings-button{border:1px solid #b18424;border-radius:9px;padding:11px 15px;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.cookie-accept{background:linear-gradient(135deg,#f0c75e,#c9962f);color:#30230d}
+.cookie-reject,.cookie-settings-button{background:#fff;color:#334139;border-color:#cbd4c8}
+.cookie-settings-button{position:fixed;right:14px;bottom:14px;z-index:999;box-shadow:0 4px 16px #17201920;display:none}
+.cookie-settings-button.is-visible{display:block}
+.cookie-banner a{color:#8c6720;font-weight:700}
+@media(max-width:700px){.cookie-banner{left:10px;right:10px;bottom:10px;padding:17px}.cookie-actions{display:grid;grid-template-columns:1fr}.cookie-actions button{width:100%;min-height:44px}.cookie-settings-button{right:10px;bottom:10px}}
+
+/* HVMC footer */
+.hvmc-footer{background:#172019;color:#e8eee7;border-top:4px solid var(--gold);padding:42px max(22px,calc((100% - 1240px)/2)) 24px}
+.footer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.footer-col h3{font-size:15px;color:var(--gold2);text-decoration:underline;text-underline-offset:5px;margin:0 0 18px}
+.footer-col a,.footer-col p{display:block;color:#c6d0c6;text-decoration:none;font-size:14px;margin:0 0 11px;overflow-wrap:anywhere}
+.footer-col a:hover{color:var(--gold2)}.footer-contact strong{display:block;color:#fff;font-size:23px;line-height:1.15;margin-bottom:12px}
+.footer-bottom{border-top:1px solid #455047;margin-top:28px;padding-top:18px;color:#aab7aa;font-size:12px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:760px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}.footer-contact strong{font-size:19px}}
+
+
+
+/* Keep the School Launcher content compact without changing other sections. */
+#school-launcher{max-width:980px}
+#school-launcher .cards{gap:16px}
+#school-launcher .card{padding:22px}
+#school-offerte{gap:24px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+@media(max-width:700px){#school-launcher .card{padding:18px}#school-offerte{grid-template-columns:1fr;gap:16px}}
+</style>
+<style>.hvmc-language{margin-left:auto;flex:0 0 auto;z-index:12;display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:40px;padding:8px 10px;border:1px solid #c9962f;border-radius:9px;color:#334139;background:#fff;font-weight:800;text-decoration:none}.hvmc-language:hover,.hvmc-language:focus-visible{background:#fff1c9}.hvmc-language:focus-visible{outline:2px solid #8c6720;outline-offset:2px}@media (min-width:701px) and (max-width:1000px){nav .nav-links{position:static;transform:none;flex:1;justify-content:center;flex-wrap:wrap;gap:0}nav .nav-links a{font-size:13px;padding:5px 6px}}</style><script>(()=>{try{const key='hvmc_site_language';if(document.documentElement.lang==='en'){localStorage.setItem(key,'en')}else if(location.pathname==='/'&&localStorage.getItem(key)==='en'){location.replace('/en/'+location.search+location.hash)}}catch{}})();</script><script>const responseMessage=(message,fallback)=>({"Ongeldige aanvraag.": "Invalid request.", "Je aanmelding is verzonden!": "Your application has been sent!", "Vul alle velden correct in.": "Please complete all fields correctly.", "Een of meer velden zijn te lang.": "One or more fields are too long.", "De e-mail kon niet worden verzonden. Probeer het later opnieuw.": "The email could not be sent. Please try again later.", "Vul geldige aantallen in.": "Please enter valid quantities.", "Je offerteaanvraag is ontvangen.": "Your quote request has been received.", "Verzenden tijdelijk niet beschikbaar.": "Sending is temporarily unavailable.", "Wacht 30 seconden voordat je opnieuw een offerte aanvraagt.": "Wait 30 seconds before requesting another quote.", "De offerteaanvraag kon niet worden verzonden. Probeer het later opnieuw.": "The quote request could not be sent. Please try again later.", "Bedankt! Je offerteaanvraag is verzonden.": "Thank you! Your quote request has been sent."})[message]||fallback;</script><link rel="alternate" hreflang="nl" href="https://hvmc.nl/"><link rel="alternate" hreflang="en" href="https://hvmc.nl/en/"></head>
+<body>
+<nav><a class="nav-brand" href="/en/" aria-label="Hero's Vault"><img src="/logo.png" alt="Hero's Vault"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-links">☰ <span>Menu</span></button><div id="mobile-nav-links" class="nav-links"><a class="nav-link active" href="/en/" data-section="home">Hero's Vault</a><a class="nav-link" href="#gamemodes" data-section="gamemodes">Gamemodes</a><a class="nav-link" href="#aanmelden" data-section="aanmelden">Apply</a><a class="nav-link" href="#kennisbank" data-section="kennisbank">Help centre</a><a class="nav-link" href="#school-launcher" data-section="school-launcher">School Launcher</a><a class="nav-link" href="#partners" data-section="partners">Partners</a><a class="nav-link" href="#doneren" data-section="doneren">Donate</a></div><a class="hvmc-language" href="/" hreflang="nl" lang="nl" aria-label="Nederlands">NL</a></nav>
+<main id="home">
+<section class="hero"><div class="hero-box"><img class="logo" src="/logo.png" alt="Hero's Vault logo"><div class="kicker motto"><span>SAFE</span><img class="motto-icon" src="/icon.png" alt=""><span>TOGETHER</span><img class="motto-icon" src="/icon.png" alt=""><span>STRONG</span></div><h1>Play. Build.<br><span>Become a hero.</span></h1><p>Welcome to Hero's Vault: a safe Minecraft server where children and young people can build, explore and have fun together.</p><div><a class="btn" href="#aanmelden">Apply</a><a class="btn" href="#gamemodes">Explore the world →</a></div></div></section>
+<section class="section"><div class="kicker">Our mission</div><h2>A server where you can be yourself.</h2><p>Hero's Vault is about playing together, creativity and a welcoming community. We want to provide a place where young players can enjoy Minecraft in a positive way.</p></section>
+<section class="section" id="gamemodes"><div class="kicker">Your adventure</div><h2>Gamemodes</h2><div class="cards"><article class="card"><div class="icon">🏙️</div><h3>Building Bendemen City</h3><p>Help build our own city, from cosy homes and shops to impressive squares and secret places. Work with other players, give the city your own style and help Bendemen City become a world where everyone feels at home.</p></article><article class="card"><div class="icon">🧱</div><h3>OneBlock</h3><p>Start with a single block and expand your world. Discover new challenges, collect resources and see how far you can go.</p></article></div><p><a class="btn" href="https://map.hvmc.nl/" target="_blank" rel="noopener noreferrer">View city map →</a><a class="btn" href="/en/regels">View server rules →</a></p></section>
+
+<section class="section" id="aanmelden"><div class="form-wrap"><div><div class="kicker">Join the Heroes Club</div><h2>Apply</h2><p>Want to join? Complete all fields. Your application will be sent securely to <strong>info@bendemen.nl</strong>.</p><p class="disclaimer"><strong>Are you under 18?</strong> Enter your parent or guardian's email address. Do not provide passwords or other unnecessary sensitive information.</p></div><form class="form" id="application-form" method="post" action="/send.php"><label for="minecraft_name">Minecraft name *</label><input id="minecraft_name" name="minecraft_name" required maxlength="100" placeholder="Your Minecraft name"><label for="email">Email address *</label><input id="email" name="email" type="email" required maxlength="254" placeholder="you@example.com"><label for="motivation">Why you want to play *</label><textarea id="motivation" name="motivation" required maxlength="5000" placeholder="Why do you want to play on Hero's Vault?"></textarea><fieldset class="platform-field"><legend>Which platform do you play on? *</legend><label><input type="radio" name="platform" value="Java Edition" required> PC Java Edition <span>(PC Java Edition)</span></label><label><input type="radio" name="platform" value="Bedrock Edition" required> Bedrock Edition <span>(PlayStation, Xbox, Switch, phone/tablet &amp; PC Bedrock Edition)</span></label></fieldset><label class="rules-agreement"><input type="checkbox" name="rules_agreement" value="1" required> I agree to the <a href="/en/regels">Server Rules</a>.</label><div class="hp-field" aria-hidden="true"><label for="website">Website</label><input id="website" type="text" name="website" tabindex="-1" autocomplete="off"></div><button class="btn" type="submit" id="submit-button">Submit application</button><div class="status" id="form-status" role="status" aria-live="polite"></div></form></div></section>
+<section class="section" id="kennisbank"><div class="kicker">Learn &amp; explore</div><h2>Hero's Vault help centre</h2><p>Find the instructions you need below.</p><div class="tabs" role="tablist"><button class="tab active" type="button" data-tab="incident">⚠️ Had a conflict or experienced a problem?</button><button class="tab" type="button" data-tab="join">🎮 How do I join the server?</button><button class="tab" type="button" data-tab="commands">⌨️ How do I enter commands?</button><button class="tab" type="button" data-tab="contact">📞 Need more help?</button></div>
+<div id="incident" class="tab-panel active"><div class="incident"><h3>Had a conflict or experienced a problem?</h3><p>Contact us via WhatsApp as soon as possible.</p><a class="whatsapp-btn" href="https://wa.me/31683771524" target="_blank" rel="noopener">💬 Contact us via WhatsApp</a><p class="disclaimer"><strong>Under 18?</strong> Ask your parents to review the situation and contact us.</p><p><strong>Please tell us:</strong></p><ul class="incident-list"><li><strong>The other player's name</strong></li><li><strong>What happened</strong></li><li><strong>Date and time of the incident</strong> — an approximate time is fine, but be as accurate as possible.</li><li><strong>Screenshots/evidence</strong> — optional but recommended.</li></ul></div></div>
+<div id="join" class="tab-panel"><div class="card"><h3>How do I join the server?</h3><p><strong>Please note: you must already be on the whitelist before you can play.</strong></p><div class="device-tabs"><button class="device-tab active" type="button" data-device="console">🎮 Xbox / Playstation / Switch</button><button class="device-tab" type="button" data-device="mobile">📱 Mobile / tablet</button><button class="device-tab" type="button" data-device="java">💻 PC Java Edition</button><button class="device-tab" type="button" data-device="windows">🪟 PC Bedrock Edition</button></div><div id="console" class="device-panel"><h4>Playstation / Xbox / Switch</h4><p>You need a Microsoft account and an online subscription for your console.</p><p><strong>Step 1</strong> — Add the player <strong>SpeelHVMC</strong>.</p><p><a class="btn" href="https://play.xbox.com/user/SpeelHVMC" target="_blank" rel="noopener">View account</a></p><p><strong>Step 2</strong> — Once the bot automatically accepts you, it appears in your friends list and sends you an invitation the first time.</p><p><strong>Step 3</strong> — The server should appear as a world belonging to <strong>SpeelHVMC</strong> under friends or LAN games.</p><p><strong>Step 4</strong> — Connect to the world of <strong>SpeelHVMC</strong>.</p><p><strong>Step 5</strong> — Have fun!</p><p><strong>Please note!</strong> If you have not played for 14 days since your last session, you will need to add SpeelHVMC again when you return.</p></div><div id="mobile" class="device-panel" hidden><h4>Mobile / tablet</h4><p><strong>Step 1</strong> — Open the Servers tab.</p><p><strong>Step 2</strong> — Select Add Server.</p><p><strong>Step 3</strong> — IP: <strong>play.hvmc.nl</strong> · Port: <strong>19132</strong></p><p><strong>Step 4</strong> — Select Add Server.</p><p><strong>Step 5</strong> — Select Play and have fun!</p></div><div id="java" class="device-panel" hidden><h4>Computer — PC Java Edition</h4><p><strong>Step 1</strong> — Launch PC Java Edition with at least version <strong>26.3</strong>.</p><p><strong>Step 2</strong> — Open Multiplayer.</p><p><strong>Step 3</strong> — Select Add Server. Name: <strong>HVMC</strong> · IP: <strong>play.hvmc.nl</strong>.</p><p><strong>Step 4</strong> — Select Done.</p><p><strong>Step 5</strong> — Select Join Server and have fun!</p></div><div id="windows" class="device-panel" hidden><h4>Computer — PC Bedrock Edition</h4><p><strong>Step 1</strong> — Open the Servers tab.</p><p><strong>Step 2</strong> — Select Add Server.</p><p><strong>Step 3</strong> — IP: <strong>play.hvmc.nl</strong> · Port: <strong>19132</strong>.</p><p><strong>Step 4</strong> — Select Add Server.</p><p><strong>Step 5</strong> — Select Play and have fun!</p></div></div></div>
+<div id="commands" class="tab-panel"><div class="card"><h3>How do I enter commands?</h3><p>Commands are always entered in chat. Opening chat differs by platform. Check your game settings to find out how to open it.</p><p>A command always starts with <strong>/</strong> followed by the command name. The server will often indicate which command to use.</p></div></div>
+<div id="contact" class="tab-panel"><div class="contact-grid"><div class="contact-card"><h3>Email</h3><p><strong>For less urgent matters</strong></p><p><a href="mailto:info@bendemen.nl">info@bendemen.nl</a></p></div><div class="contact-card"><h3>WhatsApp / phone</h3><p><strong>For urgent matters</strong></p><p>WhatsApp only, please.</p><p><a href="https://wa.me/31683771524" target="_blank" rel="noopener">+31 06 8377 1524</a></p></div></div></div></section>
+<section class="section" id="school-launcher">
+<div class="kicker">Minecraft at school, with clear boundaries</div>
+<h2>HVMC School Launcher</h2>
+<p>With the <strong>HVMC School Launcher</strong> children can use Minecraft on their laptops in an environment designed specifically for schools or supervised settings. The launcher lets pupils install and start Minecraft without having to manage other software, settings or parts of the computer.</p>
+<div class="cards">
+<article class="card"><div class="icon">🎮</div><h3>Only what is needed</h3><p>Pupils get a clear, simple way to start Minecraft. The experience focuses on Minecraft, without extensive launcher options or unnecessary settings for children to manage.</p></article>
+<article class="card"><div class="icon">🛡️</div><h3>Management for the organisation</h3><p>The School Launcher is designed for controlled use on laptops at schools and organisations. Its configuration can be tailored to the organisation's agreements and needs.</p></article>
+</div>
+<h3 style="margin-top:32px">Pricing for schools and organisations</h3>
+<p>PC licences and Minecraft accounts are separate. You decide how many computers have access and how many pupils can play Minecraft simultaneously.</p>
+<h4>Monthly PC licences</h4>
+<p>Each PC licence grants one PC access to the HVMC School Launcher. The monthly fee helps cover server and infrastructure costs. The more PC licences you purchase, the lower the monthly price per licence.</p>
+<div class="cards">
+<article class="card"><h3>1–10 PC licences</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€2.00</div><p><strong>Per licence per month</strong></p></article>
+<article class="card"><h3>11–50 PC licences</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€1.50</div><p><strong>Per licence per month</strong></p></article>
+<article class="card"><h3>51–100 PC licences</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€1.00</div><p><strong>Per licence per month</strong></p></article>
+<article class="card"><h3>101–250 PC licences</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€0.50</div><p><strong>Per licence per month</strong></p></article>
+<article class="card"><h3>251–500+ PC licences</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€0.25</div><p><strong>Per licence per month</strong></p><p>Also applies to more than 500 licences.</p></article>
+<article class="card"><h3>Unlimited PC licences</h3><div style="font-size:clamp(26px,4vw,36px);font-weight:800;color:#172019">On request</div><p>Unlimited PC licences are available. Request a tailored quote.</p><a class="btn" href="#school-offerte" data-quote-unlimited>Request a quote</a></article>
+</div>
+<p class="muted">The applicable volume rate applies to every PC licence in the purchased quantity.</p>
+<article class="card" style="margin-top:20px"><h3>Minecraft account</h3><div style="font-size:clamp(32px,5vw,44px);font-weight:800;color:#172019">€ 20</div><p><strong>€20 one-time fee per Minecraft account</strong></p><p>A maximum of 1,000 Minecraft accounts per organisation. A Minecraft account is made available to an activated PC through the account pool. The number of available accounts determines how many pupils can play at the same time. Minecraft account purchase costs are one-time charges, separate from monthly PC licences.</p></article>
+<div class="card" style="margin-top:20px"><h3>More PCs than accounts? Absolutely.</h3><p>For example, a school can purchase 100 PC licences and 50 Minecraft accounts. All 100 activated PCs can use the launcher, but at most 50 pupils can play Minecraft at the same time when all accounts are available.</p><p><strong>Example calculation:</strong> 100 × €1.00 = <strong>€100 per month</strong> for the PC licences. The 50 Minecraft accounts cost a separate 50 × €20 = <strong>€1,000 one-time</strong>.</p></div>
+<div class="card" style="margin-top:20px">
+<div class="kicker">In practice</div>
+<h3>Successfully used by the learning group at Stichting Superhelden</h3>
+<p>The HVMC School Launcher is successfully used by the <strong>learning group at Stichting Superhelden</strong>. There, it supports Minecraft on laptops in an environment where children do not need to install, open or configure other software themselves.</p>
+<p>Schools and organisations that manage many laptops or other computers can also enquire about the possibilities of this system.</p>
+<a class="btn" href="#school-offerte">Request a quote</a>
+</div>
+<div class="form-wrap" id="school-offerte" style="margin-top:32px;scroll-margin-top:100px">
+<div><h3>Request a quote</h3><p>Create your own combination of PC licences and Minecraft accounts. You will receive a quote by email. There is no obligation.</p><p class="disclaimer">Only enter business contact details, not pupils' details. See our <a href="/en/privacy">privacy policy</a>.</p></div>
+<form class="form" id="quote-form" action="/quote.php" method="post">
+<label for="quote-organization">School or organisation name *</label><input id="quote-organization" name="organization" required maxlength="160" autocomplete="organization">
+<label for="quote-contact">Contact person *</label><input id="quote-contact" name="contact" required maxlength="120" autocomplete="name">
+<label for="quote-email">Business email address *</label><input id="quote-email" name="email" type="email" required maxlength="254" autocomplete="email">
+<label for="quote-phone">Phone number (optional)</label><input id="quote-phone" name="phone" type="tel" maxlength="40" autocomplete="tel">
+<fieldset class="platform-field"><legend>PC licence type *</legend><label><input type="radio" name="license_type" value="fixed" checked required> Fixed quantity</label><label><input type="radio" name="license_type" value="unlimited" required> Unlimited (on request)</label></fieldset>
+<div id="quote-pc-field"><label for="quote-pcs">Number of PC licences *</label><input id="quote-pcs" name="pc_count" type="number" min="1" max="1000000" step="1" value="10" required></div>
+<label for="quote-accounts">Number of Minecraft accounts (0–1,000) *</label><input id="quote-accounts" name="account_count" type="number" min="0" max="1000" step="1" value="0" required>
+<div class="disclaimer" id="quote-estimate" role="status" aria-live="polite"></div>
+<label for="quote-notes" style="margin-top:18px">Notes (optional)</label><textarea id="quote-notes" name="notes" maxlength="2000" placeholder="For example, number of locations or preferred start date."></textarea>
+<div class="hp-field" aria-hidden="true"><label for="quote-website">Website</label><input id="quote-website" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="btn" type="submit" id="quote-submit">Request a quote</button><div class="status" id="quote-status" role="status" aria-live="polite"></div>
+</form>
+</div>
+</section>
+<section class="section" id="partners"><div class="kicker">Stronger together</div><h2>Partners &amp; recognition</h2><div class="partners"><div class="partner"><h3>Main partner</h3><a class="partner-logo-link" href="https://www.stichtingsuperhelden.nl/" target="_blank" rel="noopener noreferrer" aria-label="Visit Stichting Superhelden"><img src="/Partners/stichtingsuperhelden.png" alt="Stichting Superhelden"></a></div><div class="partner"><h3>Other partners</h3><div class="other-partners"><div class="other-partner-track"><div class="track-group"><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen"><picture><source srcset="/Partners/bendemen.avif" type="image/avif"><img src="/Partners/bendemen.png" alt="Bendemen"></source></picture></a></div><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen Studios"><picture><source srcset="/Partners/bendemenstudios.avif" type="image/avif"><img src="/Partners/bendemenstudios.png" alt="Bendemen Studios"></source></picture></a></div></div><div class="track-group"><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen"><picture><source srcset="/Partners/bendemen.avif" type="image/avif"><img src="/Partners/bendemen.png" alt="Bendemen"></source></picture></a></div><div class="other-partner-slide"><a class="other-partner-logo-link" href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen Studios"><picture><source srcset="/Partners/bendemenstudios.avif" type="image/avif"><img src="/Partners/bendemenstudios.png" alt="Bendemen Studios"></source></picture></a></div></div></div></div></div><div style="padding-top:15px"><h3>Recognised by</h3><div class="recognitions"><div class="recognition-track"><div class="track-group"><div class="recognition-slide"><a href="https://www.stichtingsuperhelden.nl/" target="_blank" rel="noopener noreferrer" aria-label="Visit Stichting Superhelden"><img src="/Partners/stichtingsuperhelden.png" alt="Stichting Superhelden"></a></div><div class="recognition-slide"><a href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen"><picture><source srcset="/Partners/bendemen.avif" type="image/avif"><img src="/Partners/bendemen.png" alt="Bendemen"></source></picture></a></div><div class="recognition-slide"><a href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen Studios"><picture><source srcset="/Partners/bendemenstudios.avif" type="image/avif"><img src="/Partners/bendemenstudios.png" alt="Bendemen Studios"></source></picture></a></div></div><div class="track-group"><div class="recognition-slide"><a href="https://www.stichtingsuperhelden.nl/" target="_blank" rel="noopener noreferrer" aria-label="Visit Stichting Superhelden"><img src="/Partners/stichtingsuperhelden.png" alt="Stichting Superhelden"></a></div><div class="recognition-slide"><a href="https://www.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen"><picture><source srcset="/Partners/bendemen.avif" type="image/avif"><img src="/Partners/bendemen.png" alt="Bendemen"></source></picture></a></div><div class="recognition-slide"><a href="https://studios.bendemen.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bendemen Studios"><picture><source srcset="/Partners/bendemenstudios.avif" type="image/avif"><img src="/Partners/bendemenstudios.png" alt="Bendemen Studios"></source></picture></a></div></div></div></div></div><div class="partner-contact"><div class="partner-contact-icon">✉</div><div><h3>Interested in working with Hero's Vault?</h3><p>Would you like to become a partner or recognise Hero's Vault as a safe and educational environment?</p><div class="partner-contact-links"><span>Email: <a href="mailto:info@bendemen.nl">info@bendemen.nl</a></span><span>WhatsApp: <a href="https://wa.me/31683771524" target="_blank" rel="noopener">+31 06 8377 1524</a></span></div></div></div></div></section>
+<section class="section" id="doneren"><div class="donate"><div class="kicker">Help our world grow</div><h2>Support Hero's Vault</h2><p>Donations help make future server expansions, new features and real-life events possible.</p><a class="btn" href="https://payment-links.mollie.com/payment/YoQpyxRxKiBZfnzJ86H8g" target="_blank" rel="noopener">💛 Donate</a></div></section>
+</main>
+<footer class="hvmc-footer">
+ <div class="footer-grid">
+  <div class="footer-col"><h3>Information</h3><a href="/en/privacy">Privacy policy</a><a href="/en/cookies">Cookie policy</a><a href="/en/imprint">Imprint</a><a href="/en/disclaimer">Disclaimer</a><a href="/en/regels">Server rules</a></div>
+  <div class="footer-col"><h3>Useful links</h3><a href="https://www.bendemen.com" target="_blank" rel="noopener">Bendemen</a><a href="https://studios.bendemen.com" target="_blank" rel="noopener">Bendemen Studios</a><a href="https://stichtingsuperhelden.nl" target="_blank" rel="noopener">Stichting Superhelden</a><a href="https://play.xbox.com/user/SpeelHVMC" target="_blank" rel="noopener">SpeelHVMC account</a></div>
+  <div class="footer-col footer-contact"><strong>Contact details</strong><a href="mailto:info@bendemen.nl">Email: Info@bendemen.nl</a><a href="tel:+31683594534">Phone number: +31 06 835 945 34</a><p>Managed by Bendemen Studios</p></div>
+ </div>
+ <div class="footer-bottom"><span>© 2026 Hero's Vault (HVMC)</span><span>A safe place to play, build and become a hero.</span></div>
+</footer>
+<script>const tabs=document.querySelectorAll('.tab');tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab-panel').forEach(x=>x.classList.remove('active'));t.classList.add('active');document.getElementById(t.dataset.tab).classList.add('active')}));const deviceTabs=document.querySelectorAll('.device-tab');deviceTabs.forEach(t=>t.addEventListener('click',()=>{deviceTabs.forEach(x=>x.classList.remove('active'));document.querySelectorAll('.device-panel').forEach(x=>x.hidden=true);t.classList.add('active');document.getElementById(t.dataset.device).hidden=false}));const menuToggle=document.querySelector('.menu-toggle'),nav=document.querySelector('nav'),mobileNav=document.querySelector('#mobile-nav-links');menuToggle?.addEventListener('click',()=>{const open=!nav.classList.contains('mobile-menu-open');nav.classList.toggle('mobile-menu-open',open);if(mobileNav)mobileNav.style.display=open?'flex':'none';menuToggle.setAttribute('aria-expanded',String(open));menuToggle.innerHTML=open?'✕ <span>Close</span>':'☰ <span>Menu</span>'});const navLinks=document.querySelectorAll('.nav-link'),sections=[...navLinks].map(a=>document.getElementById(a.dataset.section)).filter(Boolean),updateNav=()=>{const marker=(document.querySelector('nav')?.getBoundingClientRect().height||0)+110;let current='home';for(const section of sections){if(section.getBoundingClientRect().top<=marker)current=section.id;else break}if(scrollY+innerHeight>=document.documentElement.scrollHeight-8)current=sections.at(-1)?.id||current;navLinks.forEach(a=>a.classList.toggle('active',a.dataset.section===current));};addEventListener('scroll',updateNav,{passive:true});addEventListener('resize',()=>{if(window.innerWidth>700){nav.classList.remove('mobile-menu-open');if(mobileNav)mobileNav.style.removeProperty('display');menuToggle?.setAttribute('aria-expanded','false');if(menuToggle)menuToggle.innerHTML='☰ <span>Menu</span>';}updateNav();},{passive:true});addEventListener('hashchange',updateNav);const routeMap={home:'/en/',gamemodes:'/en/gamemodes','server-regels':'/en/regels',regels:'/en/regels',aanmelden:'/en/aanmelden',kennisbank:'/en/kennisbank','school-launcher':'/en/school-launcher',partners:'/en/partners',doneren:'/en/doneren'};navLinks.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const target=document.getElementById(a.dataset.section);if(target)target.scrollIntoView({behavior:'smooth',block:'start'});const route=routeMap[a.dataset.section]||'/en/';if(location.pathname!==route||location.hash)history.pushState(null,'',route);navLinks.forEach(x=>x.classList.remove('active'));a.classList.add('active');if(window.innerWidth<=700){nav.classList.remove('mobile-menu-open');if(mobileNav)mobileNav.style.display='none';menuToggle?.setAttribute('aria-expanded','false');if(menuToggle)menuToggle.innerHTML='☰ <span>Menu</span>';}}));const restoreSection=()=>{const path=location.pathname.replace(/\/$/,'')||'/';const pathSection=Object.keys(routeMap).find(key=>routeMap[key]===path);const hashSection=location.hash.slice(1);const target=document.getElementById(hashSection||pathSection||'home');if(target)target.scrollIntoView({behavior:'instant',block:'start'});updateNav();};if('scrollRestoration' in history)history.scrollRestoration='manual';addEventListener('popstate',restoreSection);if(location.pathname!=='/en/'||location.hash)setTimeout(restoreSection,0);updateNav();const form=document.getElementById('application-form'),status=document.getElementById('form-status'),button=document.getElementById('submit-button');form.addEventListener('submit',async e=>{e.preventDefault();status.className='status';status.textContent='Sending application…';button.disabled=true;try{const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}),data=await r.json();if(!r.ok||!data.ok)throw Error(responseMessage(data.message,'Sending failed.'));status.className='status success';status.textContent=responseMessage(data.message,'Your application has been sent!');form.reset()}catch(err){status.className='status error';status.textContent=err.message||'Something went wrong. Please try again later.'}finally{button.disabled=false}});</script>
+
+          
+
+
+<script>
+(() => {
+  const updateTrack = track => {
+    let source = track.firstElementChild;
+    if (!source) return;
+    if (track.dataset.marqueeReady !== '1') {
+      const clone = source.cloneNode(true);
+      clone.setAttribute('aria-hidden','true');
+      clone.querySelectorAll('a,button,input,[tabindex]').forEach(el => el.tabIndex = -1);
+      track.replaceChildren(source,clone);
+      track.dataset.marqueeReady='1';
+    }
+    const distance = source.getBoundingClientRect().width;
+    if (distance > 0) track.style.setProperty('--marquee-distance', '-' + distance + 'px');
+    track.style.animation = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'none' : 'partner-marquee-pixel 22s linear infinite';
+  };
+  const init = () => document.querySelectorAll('.recognition-track,.other-partner-track').forEach(track => {
+    updateTrack(track);
+    if (track.dataset.marqueeBound === '1') return;
+    track.dataset.marqueeBound = '1';
+    const container=track.parentElement;
+    container.addEventListener('pointerenter', () => track.style.animationPlayState='paused');
+    container.addEventListener('pointerleave', () => track.style.animationPlayState='running');
+    container.addEventListener('focusin', () => track.style.animationPlayState='paused');
+    container.addEventListener('focusout', e => {if(!container.contains(e.relatedTarget))track.style.animationPlayState='running';});
+    track.querySelectorAll('img').forEach(img=>img.addEventListener('load',()=>updateTrack(track),{once:true}));
+  });
+  let timer;
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+  addEventListener('load',init,{once:true});
+  addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(init,150)},{passive:true});
+})();
+</script>
+
+
+<div id="hvmc-cookie-consent" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="hvmc-cookie-title" aria-describedby="hvmc-cookie-description">
+  <h2 id="hvmc-cookie-title">Cookie preferences</h2>
+  <p id="hvmc-cookie-description">HVMC uses necessary storage to remember your cookie preferences. If you allow analytics cookies, Google Analytics and Google Tag Manager help us understand how the website is used. You can change your choice at any time. <a href="/en/privacy">More information</a>.</p>
+  <div class="cookie-actions">
+    <button type="button" class="cookie-reject" id="hvmc-cookie-reject">Necessary only</button>
+    <button type="button" class="cookie-accept" id="hvmc-cookie-accept">Allow analytics cookies</button>
+  </div>
+</div>
+<button type="button" class="cookie-settings-button" id="hvmc-cookie-settings" aria-label="Change cookie preferences">Cookie settings</button>
+<script>
+(() => {
+  const GTM_ID = 'GTM-MBF4QCP7';
+  const CONSENT_COOKIE = 'hvmc_cookie_consent';
+  const MAX_AGE = 60 * 60 * 24 * 180;
+  const banner = document.getElementById('hvmc-cookie-consent');
+  const settingsButton = document.getElementById('hvmc-cookie-settings');
+  const acceptButton = document.getElementById('hvmc-cookie-accept');
+  const rejectButton = document.getElementById('hvmc-cookie-reject');
+  if (!banner || !settingsButton || !acceptButton || !rejectButton) return;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+
+  // Consent Mode v2: analytics en advertentietoestemming staan standaard uit.
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+
+  const readConsent = () => {
+    const item = document.cookie.split('; ').find(row => row.startsWith(CONSENT_COOKIE + '='));
+    try { return item ? decodeURIComponent(item.split('=').slice(1).join('=')) : null; } catch { return null; }
+  };
+  const saveConsent = value => {
+    const secure = location.protocol === 'https:' ? '; Secure' : '';
+    document.cookie = CONSENT_COOKIE + '=' + encodeURIComponent(value) +
+      '; Max-Age=' + MAX_AGE + '; Path=/; SameSite=Lax' + secure;
+  };
+  let gtmLoaded = false;
+
+  const loadGTM = () => {
+    if (gtmLoaded) return;
+    gtmLoaded = true;
+    window.dataLayer.push({'gtm.start': Date.now(), event: 'gtm.js'});
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM_ID);
+    document.head.appendChild(script);
+  };
+
+  const applyConsent = analyticsAllowed => {
+    window.gtag('consent', 'update', {
+      analytics_storage: analyticsAllowed ? 'granted' : 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    if (analyticsAllowed) loadGTM();
+  };
+
+  const closeBanner = () => {
+    banner.classList.remove('is-visible');
+    settingsButton.classList.add('is-visible');
+  };
+  const openBanner = () => {
+    banner.classList.add('is-visible');
+    settingsButton.classList.remove('is-visible');
+  };
+
+  acceptButton.addEventListener('click', () => {
+    saveConsent('analytics');
+    applyConsent(true);
+    closeBanner();
+  });
+  rejectButton.addEventListener('click', () => {
+    saveConsent('necessary');
+    applyConsent(false);
+    closeBanner();
+  });
+  settingsButton.addEventListener('click', openBanner);
+
+  const savedChoice = readConsent();
+  if (savedChoice === 'analytics') {
+    applyConsent(true);
+    closeBanner();
+  } else if (savedChoice === 'necessary') {
+    applyConsent(false);
+    closeBanner();
+  } else {
+    openBanner();
+  }
+})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('a[href="/en/#hvmc-cookie-settings"]').forEach(link=>link.addEventListener('click',()=>{sessionStorage.setItem('hvmc-open-cookie-settings','1')}));if(location.hash==='#hvmc-cookie-settings'){document.getElementById('hvmc-cookie-settings')?.click()}});
+</script>
+
+<script>
+(() => {
+  const form = document.getElementById('quote-form');
+  const pcs = document.getElementById('quote-pcs');
+  const accountCount = document.getElementById('quote-accounts');
+  const estimate = document.getElementById('quote-estimate');
+  const status = document.getElementById('quote-status');
+  const submit = document.getElementById('quote-submit');
+  const money = new Intl.NumberFormat('en-GB', {style:'currency',currency:'EUR'});
+  function pcRateCents(quantity) {
+    return quantity <= 10 ? 200 : quantity <= 50 ? 150 : quantity <= 100 ? 100 : quantity <= 250 ? 50 : 25;
+  }
+  function updateEstimate() {
+    const unlimited = form.elements.license_type.value === 'unlimited';
+    pcs.disabled = unlimited; pcs.required = !unlimited;
+    document.getElementById('quote-pc-field').hidden = unlimited;
+    const accounts = Number(accountCount.value);
+    const pcCount = Number(pcs.value);
+    if (!accountCount.checkValidity() || (!unlimited && !pcs.checkValidity())) {
+      estimate.textContent = 'Enter valid quantities to calculate your price.'; return;
+    }
+    const parts = [unlimited ? 'PC licences: on request' : 'PC licences: ' + money.format(pcCount * pcRateCents(pcCount) / 100) + ' per month',
+      'Minecraft accounts: ' + money.format(accounts * 20) + ' one-time',
+      'Maximum ' + (unlimited ? accounts : Math.min(pcCount, accounts)) + ' simultaneous players (subject to account availability).'];
+    estimate.replaceChildren(...parts.map(text => {const line=document.createElement('div');line.textContent=text;return line;}));
+  }
+  form.addEventListener('input', updateEstimate);
+  form.addEventListener('change', updateEstimate);
+  document.querySelectorAll('[data-quote-unlimited]').forEach(link => link.addEventListener('click', () => {
+    form.elements.license_type.value = 'unlimited'; updateEstimate();
+  }));
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!form.reportValidity() || submit.disabled) return;
+    submit.disabled = true; status.className = 'status'; status.textContent = 'Sending quote request…';
+    try {
+      const response = await fetch(form.action, {method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+      const data = await response.json();
+      if (!response.ok || !data.ok) throw new Error(responseMessage(data.message, 'Sending failed.'));
+      status.className = 'status success'; status.textContent = responseMessage(data.message,"Thank you! Your quote request has been sent.");
+      form.reset(); updateEstimate();
+    } catch (error) {
+      status.className = 'status error'; status.textContent = error.message || 'Something went wrong. Please try again later.';
+    } finally {submit.disabled = false;}
+  });
+  updateEstimate();
+})();
+</script>
+<script>(()=>{const link=document.querySelector('.hvmc-language');if(!link)return;const en=document.documentElement.lang==='en';const target=()=>{let p=location.pathname;if(en){p=p.replace(/^\/en(?=\/|$)/,'')||'/'}else{p='/en'+p}return p+location.search+location.hash};const update=()=>{link.href=target()};update();window.addEventListener('popstate',update);window.addEventListener('hashchange',update);link.addEventListener('pointerenter',update);link.addEventListener('focus',update);link.addEventListener('click',()=>{update();try{localStorage.setItem('hvmc_site_language',en?'nl':'en')}catch{}});})();</script></body>
+</html>
